@@ -50,11 +50,11 @@ Users can browse food categories, search for recipes, view ingredients and cooki
 
 ### Home Screen
 
-![Home Screen](screenshots/home.png)
+![Home Screen](screenshots/a1.png)
 
 ### Search Screen
 
-![Search Screen](screenshots/search.png)
+![Search Screen](screenshots/a2.png)
 
 ### Recipe Details
 
