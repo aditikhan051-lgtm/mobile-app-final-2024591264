@@ -15,7 +15,7 @@ class RecipeApp extends StatelessWidget {
       debugShowCheckedModeBanner: false,
 
       // App Name
-      title: "Saharia's Kitchen",
+      title: "Taste with Aditi",
 
       // Custom Food Theme
       theme: ThemeData(
