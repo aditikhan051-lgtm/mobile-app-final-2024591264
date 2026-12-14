@@ -74,13 +74,13 @@ Users can browse food categories, search for recipes, view ingredients and cooki
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/sahariakhan777/mobile-app-final-2024991265.git
+git clone https://github.com/aditikhan051/mobile-app-final-2024591264.git
 ```
 
 **2. Open the project folder**
 
 ```bash
-cd mobile-app-final-2024991265
+cd mobile-app-final-2024591264
 ```
 
 **3. Install dependencies**
